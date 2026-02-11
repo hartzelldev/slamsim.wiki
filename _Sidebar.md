@@ -4,11 +4,11 @@
 
 ### **Core Guides**
 
-* [[Getting-Started]]  
-* [[Roster-and-Championships]]  
-* [[Booking-Events]]
+* [[Getting Started]]  
+* [[Roster And Championships]]  
+* [[Booking Events]]
 
 ### **Features & Maintenance**
 
-* [[Fan-Mode-and-News]]  
-* [[Maintenance-and-Tools]]
+* [[Fan Mode And News]]  
+* [[Maintenance And Tools]]
